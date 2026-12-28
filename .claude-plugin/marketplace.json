@@ -1,0 +1,11 @@
+{
+  "name": "steer",
+  "owner": { "name": "Siddhant Goswami" },
+  "plugins": [
+    {
+      "name": "steer",
+      "source": "./",
+      "description": "A panel beside the chat that shows what Claude is guessing, so you can correct it with one click"
+    }
+  ]
+}

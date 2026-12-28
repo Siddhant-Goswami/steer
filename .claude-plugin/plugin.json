@@ -1,0 +1,9 @@
+{
+  "name": "steer",
+  "version": "0.1.0",
+  "description": "A panel beside the chat that shows what Claude is guessing, so you can correct it with one click",
+  "author": { "name": "Siddhant Goswami" },
+  "homepage": "https://100x-curriculum.vercel.app/c8/steer",
+  "repository": "https://github.com/Siddhant-Goswami/steer",
+  "types": "./types/index.d.ts"
+}
