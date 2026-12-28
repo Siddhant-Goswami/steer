@@ -31,12 +31,13 @@ In the desktop app: click + next to the prompt box, then Plugins, then Add marke
 | Open the panel | Type `/steer`. It stays closed until you ask. |
 | Correct a guess | Press its number, or click it. |
 | Lock in a guess that is right | Pick it anyway, so it stays that way. |
-| Say something the panel missed | Type it under "Add your own rule". |
-| Use a rule in every later session in this folder | Choose "keep for this project". |
+| Say something the panel missed | Type it under "Add your own rule" and press Enter. |
+| Use a rule in every later session in this folder | Choose "keep for this project". Right after you add a rule, that is one more Enter. |
 | Drop a question that doesn't matter | Choose "remove". |
 | Get back to the chat | Press Esc. |
+| Get back to the panel | Click it, or press ctrl+x and then Tab. |
 
-If Claude has already stopped, your pick goes with your next message. "ok go ahead" is enough.
+The panel sits beside the chat, or under it in a narrow window. If Claude has already stopped, your pick goes with your next message. "ok go ahead" is enough.
 
 ## What it does and doesn't do
 

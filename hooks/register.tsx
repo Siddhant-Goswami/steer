@@ -124,7 +124,7 @@ export const register: Register = on => {
     // The panel opens when it is asked for: every look uses the person's own allowance.
     // Kept rules reach Claude either way, so say that they are there.
     if (kept.length > 0) {
-      $.ui.toast(`steer: Claude has ${kept.length === 1 ? 'a rule' : `${kept.length} rules`} you kept. /steer shows them.`)
+      $.ui.toast(kept.length === 1 ? 'Claude has a rule you kept. /steer shows it.' : `Claude has ${kept.length} rules you kept. /steer shows them.`)
     }
 
     return started
@@ -255,7 +255,11 @@ export const register: Register = on => {
     return (
       <Box flexDirection="column" gap={1}>
         <Text dimColor>{statusLine(board)}</Text>
-        {board.guesses.map(guessRow)}
+        {board.guesses.length > 0 && (
+          <Box flexDirection="column" gap={1} overflowY="scroll">
+            {board.guesses.map(guessRow)}
+          </Box>
+        )}
         <Input
           key={`own:${added}`}
           placeholder="Add your own rule"
@@ -263,6 +267,9 @@ export const register: Register = on => {
           onSubmit={async text => {
             const id = `own_${await $.clock.now()}`
             await change($, held => addOwn(held, text, id))
+            // The next Enter keeps the rule. Left alone, it would land on whatever moved up.
+            // Where focus cannot be moved, the rule is still added.
+            await $.ui.focus({ requestId: PANE, key: `${id}:keep` }).catch(() => undefined)
           }}
         />
       </Box>
