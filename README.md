@@ -56,7 +56,3 @@ The panel sits beside the chat, or under it in a narrow window. If Claude has al
 ```
 /plugin uninstall steer@steer
 ```
-
-## Credit
-
-The idea comes from [pirate/codex-structured-steering](https://github.com/pirate/codex-structured-steering), a Mac app that does this for Codex. This is a separate build and shares no code with it.
